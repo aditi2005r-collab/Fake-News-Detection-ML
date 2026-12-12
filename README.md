@@ -46,6 +46,11 @@ The objective is to classify news articles as fake or real using Machine Learnin
 - Multi-Layer Perceptron (MLP)
 
 ## Model Evaluation
+### Model Accuracy Comparison
+
+![Model Accuracy Comparison](fake_news_accuracy_comparison.png)
+
+These results are from the original internship notebook evaluations and may be affected by data leakage.
 
 The models were evaluated using:
 
